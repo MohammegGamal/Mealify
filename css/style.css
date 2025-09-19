@@ -1,0 +1,369 @@
+:root {
+    scroll-behavior: smooth;
+    --main-color: #cf1212;
+}
+
+*,
+::after,
+::before {
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: "fun";
+    src: url(../webfonts/AmaticSC-Regular.ttf)
+}
+
+.bg-main {
+    background-color: var(--main-color);
+}
+
+.text-main {
+    color: var(--main-color);
+}
+
+.s-radius {
+    border-radius: 0 50px 50px 50px;
+}
+
+.s-radius:hover {
+    background-color: #ec1818;
+}
+
+.nav-bar {
+    z-index: 999;
+    background-color: white;
+}
+
+nav span {
+    color: var(--main-color);
+}
+
+nav ul {
+    list-style: none;
+}
+
+.nav-bar a {
+    text-decoration: none;
+    color: gray;
+    font-size: 20px;
+    transition: .3s;
+}
+
+.inner-card {
+    transition: .5s;
+}
+
+.inner-card:hover {
+    transform: scale(1.05);
+}
+
+.nav-bar li {
+    position: relative;
+}
+
+.nav-bar li::before {
+    content: "";
+    width: 80%;
+    height: 3px;
+    position: absolute;
+    top: 100%;
+    left: 10%;
+    background-color: #cf1212;
+    transform: scaleX(0);
+    transition: .3s;
+}
+
+header {
+    height: 100vh;
+    padding-top: 10px;
+    background-color: #eeeeee;
+}
+
+.nav-bar li:hover a {
+    color: black;
+}
+
+.nav-bar li:hover::before {
+    transform: scaleX(1);
+}
+
+.h-head {
+    font-size: 40px;
+}
+
+.video {
+    background-image: linear-gradient(to right, var(--main-color)0%, var(--main-color)15%, #eeeeee 15%);
+}
+
+.video a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    transition: .3s;
+
+}
+
+.awesome {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: white;
+    transition: .3s;
+}
+
+.video:hover a {
+    color: var(--main-color);
+}
+
+.video:hover .awesome {
+    color: var(--main-color);
+}
+
+.f-fun {
+    font-family: "fun";
+}
+
+.head-image:hover {
+    animation: dish .2s infinite;
+}
+
+
+.card-icons {
+    width: 40px;
+    font-size: 30px;
+    justify-content: center;
+    align-items: center;
+    right: 10px;
+    top: 10px;
+    transition: .5s;
+    transform: translateX(100px);
+    background-color: #ffffff51;
+}
+
+.card-icons i {
+    transition: .3s;
+    color: rgba(128, 128, 128, 0.699);
+}
+
+.card-icons i:hover {
+    color: #555555;
+}
+
+.inner-card:hover .card-icons {
+    transform: translateX(0);
+}
+
+#chefs h1 {
+    font-size: 50px;
+}
+
+.card-content {
+    color: gray;
+}
+
+.gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: .3s;
+    transform-origin: center center;
+}
+
+.ga {
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+}
+
+#gallery
+{
+    background-color: #eeeeee;
+}
+
+.bg-ee
+{
+    background-color: #eeeeee;
+}
+
+.data-icon
+{
+    width: 50px;
+    height: 50px;
+}
+.layout
+{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #000000a4;
+    transition: .7s;
+    color: white;
+    text-align: center;
+    transform: translateY(1000px);
+    padding: 10px;
+}
+.gallery-head h1
+{
+    font-size:60px;
+}
+.ga:hover .layout
+{
+    transform: translateY(0);
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-areas:
+        "pizza"
+        "Beef"
+        "Burger"
+        "Levitation"
+        "Frittata"
+        "Lyulya"
+        "Crispy"
+    ;
+    gap: 20px;
+}
+
+.ga:hover img{
+
+    transform: scale(1.1);
+
+}
+
+.pizza {
+    grid-area: pizza;
+}
+
+.Beef {
+    grid-area: Beef;
+}
+
+.Burger {
+    grid-area: Burger;
+}
+
+.Levitation {
+    grid-area: Levitation;
+}
+
+.Frittata {
+    grid-area: Frittata;
+}
+
+.Lyulya {
+    grid-area: Lyulya;
+}
+
+.Crispy {
+    grid-area: Crispy;
+}
+
+form input
+{
+    border-radius: 10px;
+    border: 0;
+    padding: 15px;
+    margin: 15px; 
+    font-size: 20px;
+    transition: .4s;
+}
+form textarea
+{
+    border-radius: 10px;
+    border: 0;
+    padding: 15px;
+    margin: 15px; 
+    width: 93%;
+    font-size: 20px;
+        transition: .4s;
+
+}
+form button
+{
+    border: 0;
+    border-radius: 20px;
+    width: 150px;
+    padding: 15px;
+    font-size: 20px;
+}
+.half
+{
+    width: 45%;
+}
+.compelet
+{
+    width: 93%;
+    margin: 15px;
+}
+
+.inp:focus
+{
+    outline: none;
+    border: 2px solid var(--main-color);
+    box-shadow: 1px 1px 5px var(--main-color);
+    transform: scale(1.01, 1.01) translate(5px, -5px);
+}
+
+footer
+{
+    color: white;
+    width: 100%;
+    height: 50vh;
+    background-image: url(../images/textured-metal-background.jpg);
+    background-size: 100% 100%;
+    background-position: center center;
+}
+.footer-1 img{
+    width: 45px;
+}
+
+.footer-icons i
+{
+    font-size: 30px;
+}
+.footer-2 button{
+    border: 2px solid var(--main-color);
+}
+.menu{
+    transition: .3s;
+}
+.menu:hover{
+    background-color: #a0a0a0b3;
+    transform: translate(3px,-1px);
+}
+
+.footer-3 i
+{
+    font-size: 25px;
+
+}
+
+@keyframes dish {
+    0% {
+        transform: translateX(0px) rotate(0deg);
+    }
+
+    25% {
+        transform: translateX(3px) rotate(1deg);
+    }
+
+    50% {
+        transform: translateX(0px) rotate(0deg);
+    }
+
+    75% {
+        transform: translateX(-3px) rotate(-1deg);
+    }
+
+    100% {
+        transform: translateX(0px) rotate(0deg);
+    }
+}
+
+/*     background-color: rgb(202, 202, 202); */
